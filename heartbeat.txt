@@ -1,1 +1,1 @@
-heartbeat: 2026-11-15
+heartbeat: 2026-12-01
